@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #a080bb;
+}
+
+
+header {
+    background-color: #42046b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+section {
+    background: white;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+}
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 200px;
+}
+
+.about-container img {
+    width: 200px;
+    border-radius: 10px;
+}
+h2 {
+    color: #42046b;
+}
+
+
+footer {
+    background: plum;
+    color: rgb(148, 15, 115);
+    text-align: center;
+    padding: 10px;
+
+}
+#contact {
+    background: white;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+}
+
+#contact h2 {
+    color: #42046b;
+}
+
+#contact a {
+    text-decoration: none;
+    color: #984fb9;
+    margin-right: 5px;
+}
+
+form {
+    margin-top: 15px;
+}
+
+input, textarea {
+    width: 50%;
+    padding: 10px;
+    border: 1px solid #a24dc4;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 100px;
+}
+
+button {
+    background-color: #9353b1;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #7651a7;
+}
+@media (max-width: 768px) {
+    section {
+        margin: 10px;
+        padding: 10px;
+    }
+
+    header {
+        font-size: 14px;
+    }
+}
